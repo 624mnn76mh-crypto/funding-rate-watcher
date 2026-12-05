@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "funding-rate-watcher"
+version = "0.1.0"
+description = "CLI that annualises perp funding rates and flags cash-and-carry candidates."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Wong Xing Shun" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+funding-watch = "funding_watcher.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["funding_watcher*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
