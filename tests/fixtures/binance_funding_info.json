@@ -1,0 +1,18 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "fundingIntervalHours": 8
+  },
+  {
+    "symbol": "ETHUSDT",
+    "fundingIntervalHours": 8
+  },
+  {
+    "symbol": "FIGHTUSDT",
+    "fundingIntervalHours": 4
+  },
+  {
+    "symbol": "MSTUUSDT",
+    "fundingIntervalHours": 4
+  }
+]

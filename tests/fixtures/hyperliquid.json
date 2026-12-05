@@ -1,0 +1,49 @@
+[
+  {
+    "universe": [
+      {
+        "szDecimals": 5,
+        "name": "BTC",
+        "maxLeverage": 40
+      },
+      {
+        "szDecimals": 4,
+        "name": "ETH",
+        "maxLeverage": 25
+      },
+      {
+        "szDecimals": 0,
+        "name": "MEME",
+        "maxLeverage": 5
+      },
+      {
+        "szDecimals": 0,
+        "name": "OLD",
+        "maxLeverage": 3,
+        "isDelisted": true
+      }
+    ]
+  },
+  [
+    {
+      "funding": "0.0000125",
+      "markPx": "42195.0",
+      "openInterest": "48791"
+    },
+    {
+      "funding": "0.0000125",
+      "markPx": "1293.3",
+      "openInterest": "10000"
+    },
+    {
+      "funding": "0.0002",
+      "markPx": "0.01",
+      "openInterest": "10"
+    },
+    {
+      "funding": "0.001",
+      "markPx": "1.0",
+      "openInterest": "1"
+    }
+  ]
+]
