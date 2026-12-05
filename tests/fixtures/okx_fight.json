@@ -1,0 +1,12 @@
+{
+  "code": "0",
+  "data": [
+    {
+      "fundingRate": "0.0008",
+      "fundingTime": "1796486400000",
+      "instId": "FIGHT-USDT-SWAP",
+      "nextFundingTime": "1796515200000"
+    }
+  ],
+  "msg": ""
+}

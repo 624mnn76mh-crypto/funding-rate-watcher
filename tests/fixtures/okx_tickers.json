@@ -1,0 +1,21 @@
+{
+  "code": "0",
+  "data": [
+    {
+      "instId": "BTC-USDT-SWAP",
+      "volCcy24h": "500000"
+    },
+    {
+      "instId": "ETH-USDT-SWAP",
+      "volCcy24h": "400000"
+    },
+    {
+      "instId": "FIGHT-USDT-SWAP",
+      "volCcy24h": "900000"
+    },
+    {
+      "instId": "BTC-USD-SWAP",
+      "volCcy24h": "999999"
+    }
+  ]
+}
